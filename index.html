@@ -482,6 +482,7 @@
   .tw-card .tw-art{width:100%; aspect-ratio:1/1; object-fit:cover; display:block; background:#F1EEFB;}
   .tw-card .tw-body{padding:14px 16px 16px;}
   .tw-card h4{font-size:15px; font-weight:700; margin-bottom:4px; font-family:'Inter',sans-serif;}
+  .tw-precio{font-family:'Space Mono',monospace; font-weight:700; font-size:15px; margin-top:8px;}
   .tw-note{
     font-family:'Space Mono',monospace;
     font-size:11px;
@@ -1030,10 +1031,10 @@
   // sin botón de venta (no son piezas originales a la venta).
   // -----------------------------------------------------------
   const trabajos = [
-    { titulo:"Mochila gato brujo", nota:"Bolsa mochila con pintura a mano y transfer decorativo", img:"imagenes/mochila-gato-brujo.png" },
-    { titulo:"Camiseta retrato dorado", nota:"Camiseta con pintura a mano y transfer decorativo", img:"imagenes/camiseta-retrato.png" },
-    { titulo:"Bolsa mensaje de bruja", nota:"Bolsa tote con pintura a mano y transfer decorativo", img:"imagenes/bolsa-bruja.jpg" },
-    { titulo:"Bolsa hada mariposa", nota:"Bolsa tote con pintura a mano y transfer decorativo", img:"imagenes/bolsa-hada.jpg" },
+    { titulo:"Mochila gato brujo", nota:"Bolsa mochila con pintura a mano y transfer decorativo", img:"imagenes/mochila-gato-brujo.png", precio:"30 €" },
+    { titulo:"Camiseta retrato dorado", nota:"Camiseta con pintura a mano y transfer decorativo", img:"imagenes/camiseta-retrato.png", precio:"30 €" },
+    { titulo:"Bolsa mensaje de bruja", nota:"Bolsa tote con pintura a mano y transfer decorativo", img:"imagenes/bolsa-bruja.jpg", precio:"30 €" },
+    { titulo:"Bolsa hada mariposa", nota:"Bolsa tote con pintura a mano y transfer decorativo", img:"imagenes/bolsa-hada.jpg", precio:"30 €" },
   ];
 
   const twGrid = document.getElementById('trabajosGrid');
@@ -1045,6 +1046,7 @@
       <div class="tw-body">
         <h4>${t.titulo}</h4>
         <span class="tw-note">${t.nota}</span>
+        <div class="tw-precio">${t.precio || ''}</div>
       </div>
     `;
     twGrid.appendChild(card);
